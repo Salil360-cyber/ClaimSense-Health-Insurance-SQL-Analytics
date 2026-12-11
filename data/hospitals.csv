@@ -1,0 +1,281 @@
+hospital_id,hospital_name,city,state,hospital_type,is_network,beds
+H0001,"Sunrise Nursing Home, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,165
+H0002,"Galaxy Hospital & Research Centre, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,202
+H0003,"Sunrise Multispecialty Hospital, Mumbai",Mumbai,Maharashtra,Multi-specialty,False,296
+H0004,"Seva Hospital & Research Centre, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,95
+H0005,"Prime Medical Centre, Mumbai",Mumbai,Maharashtra,General,True,78
+H0006,"Om Hospital & Research Centre, Mumbai",Mumbai,Maharashtra,Multi-specialty,False,308
+H0007,"Sahyadri Hospital & Research Centre, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,88
+H0008,"Metro Multispecialty Hospital, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,132
+H0009,"City Hospital & Research Centre, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,337
+H0010,"Life Hospital, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,34
+H0011,"Global Hospital, Mumbai",Mumbai,Maharashtra,General,True,116
+H0012,"Metro Hospital, Mumbai",Mumbai,Maharashtra,General,True,36
+H0013,"Sahyadri Nursing Home, Mumbai",Mumbai,Maharashtra,General,True,77
+H0014,"Lotus Medical Centre, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,190
+H0015,"Shanti Nursing Home, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,188
+H0016,"Hope Medical Centre, Mumbai",Mumbai,Maharashtra,General,True,38
+H0017,"Galaxy Hospital, Mumbai",Mumbai,Maharashtra,General,True,18
+H0018,"Arogya Hospital, Mumbai",Mumbai,Maharashtra,General,True,54
+H0019,"Prime Hospital & Research Centre, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,376
+H0020,"Global Nursing Home, Mumbai",Mumbai,Maharashtra,General,True,58
+H0021,"Metro Multispecialty Hospital, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,142
+H0022,"Om Nursing Home, Mumbai",Mumbai,Maharashtra,General,True,24
+H0023,"City Nursing Home, Mumbai",Mumbai,Maharashtra,General,True,54
+H0024,"Hope Medical Centre, Mumbai",Mumbai,Maharashtra,General,False,74
+H0025,"Wellness Hospital, Mumbai",Mumbai,Maharashtra,General,True,26
+H0026,"Unity Hospital & Research Centre, Mumbai",Mumbai,Maharashtra,Multi-specialty,True,380
+H0027,"Prime Medical Centre, Mumbai",Mumbai,Maharashtra,General,True,24
+H0028,"Sunrise Medical Centre, Mumbai",Mumbai,Maharashtra,General,True,24
+H0029,"Galaxy Hospital & Research Centre, Pune",Pune,Maharashtra,Multi-specialty,True,241
+H0030,"Sahyadri Medical Centre, Pune",Pune,Maharashtra,Multi-specialty,False,359
+H0031,"Galaxy Nursing Home, Pune",Pune,Maharashtra,General,True,22
+H0032,"Wellness Hospital & Research Centre, Pune",Pune,Maharashtra,Multi-specialty,True,232
+H0033,"Sahyadri Hospital & Research Centre, Pune",Pune,Maharashtra,Multi-specialty,False,205
+H0034,"Galaxy Hospital, Pune",Pune,Maharashtra,General,False,29
+H0035,"Om Multispecialty Hospital, Pune",Pune,Maharashtra,Multi-specialty,True,248
+H0036,"Apollo Star Hospital, Pune",Pune,Maharashtra,Multi-specialty,True,347
+H0037,"Galaxy Hospital, Pune",Pune,Maharashtra,General,True,64
+H0038,"Seva Medical Centre, Pune",Pune,Maharashtra,Multi-specialty,True,133
+H0039,"Sahyadri Multispecialty Hospital, Pune",Pune,Maharashtra,Multi-specialty,True,394
+H0040,"Sahyadri Multispecialty Hospital, Pune",Pune,Maharashtra,Multi-specialty,True,274
+H0041,"Sunrise Medical Centre, Pune",Pune,Maharashtra,Multi-specialty,True,198
+H0042,"Sahyadri Hospital & Research Centre, Pune",Pune,Maharashtra,Multi-specialty,True,275
+H0043,"Shanti Hospital & Research Centre, Pune",Pune,Maharashtra,Multi-specialty,False,372
+H0044,"Unity Nursing Home, Pune",Pune,Maharashtra,General,True,88
+H0045,"Prime Hospital & Research Centre, Pune",Pune,Maharashtra,Multi-specialty,True,377
+H0046,"Sahyadri Medical Centre, Pune",Pune,Maharashtra,General,True,103
+H0047,"Wellness Multispecialty Hospital, Pune",Pune,Maharashtra,Multi-specialty,True,30
+H0048,"Global Nursing Home, Pune",Pune,Maharashtra,Multi-specialty,True,160
+H0049,"City Hospital, Pune",Pune,Maharashtra,Multi-specialty,True,51
+H0050,"Apollo Star Hospital & Research Centre, Pune",Pune,Maharashtra,Multi-specialty,True,368
+H0051,"Metro Hospital & Research Centre, Pune",Pune,Maharashtra,Multi-specialty,True,84
+H0052,"Sahyadri Nursing Home, Pune",Pune,Maharashtra,General,True,28
+H0053,"Lotus Nursing Home, Pune",Pune,Maharashtra,General,True,31
+H0054,"Sahyadri Medical Centre, Pune",Pune,Maharashtra,Multi-specialty,True,119
+H0055,"Galaxy Medical Centre, Pune",Pune,Maharashtra,Multi-specialty,True,286
+H0056,"Wellness Hospital & Research Centre, Pune",Pune,Maharashtra,Multi-specialty,True,202
+H0057,"Care Nursing Home, Delhi",Delhi,Delhi,General,False,73
+H0058,"Arogya Medical Centre, Delhi",Delhi,Delhi,Multi-specialty,False,57
+H0059,"Sunrise Medical Centre, Delhi",Delhi,Delhi,General,True,38
+H0060,"Galaxy Nursing Home, Delhi",Delhi,Delhi,Multi-specialty,True,344
+H0061,"Metro Multispecialty Hospital, Delhi",Delhi,Delhi,Multi-specialty,True,114
+H0062,"Wellness Medical Centre, Delhi",Delhi,Delhi,Multi-specialty,True,275
+H0063,"Life Nursing Home, Delhi",Delhi,Delhi,General,True,17
+H0064,"Sahyadri Nursing Home, Delhi",Delhi,Delhi,Multi-specialty,True,214
+H0065,"Sunrise Multispecialty Hospital, Delhi",Delhi,Delhi,Multi-specialty,False,297
+H0066,"Wellness Multispecialty Hospital, Delhi",Delhi,Delhi,Multi-specialty,False,271
+H0067,"Metro Hospital, Delhi",Delhi,Delhi,General,True,57
+H0068,"Life Hospital, Delhi",Delhi,Delhi,General,True,37
+H0069,"Metro Hospital & Research Centre, Delhi",Delhi,Delhi,Multi-specialty,True,288
+H0070,"Prime Hospital, Delhi",Delhi,Delhi,Multi-specialty,True,184
+H0071,"Seva Multispecialty Hospital, Delhi",Delhi,Delhi,Multi-specialty,True,322
+H0072,"Medicity Hospital, Delhi",Delhi,Delhi,Multi-specialty,True,95
+H0073,"Seva Hospital, Delhi",Delhi,Delhi,General,True,57
+H0074,"Prime Nursing Home, Delhi",Delhi,Delhi,General,True,47
+H0075,"Hope Multispecialty Hospital, Delhi",Delhi,Delhi,Multi-specialty,True,40
+H0076,"City Nursing Home, Delhi",Delhi,Delhi,General,True,36
+H0077,"Om Hospital & Research Centre, Delhi",Delhi,Delhi,Multi-specialty,True,306
+H0078,"Sahyadri Multispecialty Hospital, Delhi",Delhi,Delhi,Multi-specialty,True,281
+H0079,"Prime Multispecialty Hospital, Delhi",Delhi,Delhi,Multi-specialty,False,349
+H0080,"Sahyadri Hospital & Research Centre, Delhi",Delhi,Delhi,Multi-specialty,True,397
+H0081,"Apollo Star Hospital & Research Centre, Delhi",Delhi,Delhi,Multi-specialty,True,146
+H0082,"Galaxy Nursing Home, Delhi",Delhi,Delhi,Multi-specialty,False,58
+H0083,"Life Medical Centre, Delhi",Delhi,Delhi,Multi-specialty,False,112
+H0084,"Sanjeevani Multispecialty Hospital, Delhi",Delhi,Delhi,Multi-specialty,True,260
+H0085,"Om Nursing Home, Bengaluru",Bengaluru,Karnataka,General,True,21
+H0086,"Galaxy Medical Centre, Bengaluru",Bengaluru,Karnataka,General,False,118
+H0087,"Unity Multispecialty Hospital, Bengaluru",Bengaluru,Karnataka,Multi-specialty,True,317
+H0088,"Galaxy Multispecialty Hospital, Bengaluru",Bengaluru,Karnataka,Multi-specialty,False,220
+H0089,"Unity Hospital, Bengaluru",Bengaluru,Karnataka,Multi-specialty,False,217
+H0090,"Sunrise Medical Centre, Bengaluru",Bengaluru,Karnataka,General,True,119
+H0091,"Life Hospital, Bengaluru",Bengaluru,Karnataka,Multi-specialty,True,373
+H0092,"Hope Nursing Home, Bengaluru",Bengaluru,Karnataka,Multi-specialty,True,182
+H0093,"City Hospital, Bengaluru",Bengaluru,Karnataka,General,False,99
+H0094,"Galaxy Medical Centre, Bengaluru",Bengaluru,Karnataka,General,False,92
+H0095,"Arogya Nursing Home, Bengaluru",Bengaluru,Karnataka,Multi-specialty,False,119
+H0096,"Metro Nursing Home, Bengaluru",Bengaluru,Karnataka,General,True,60
+H0097,"Sunrise Medical Centre, Bengaluru",Bengaluru,Karnataka,General,True,112
+H0098,"Metro Hospital & Research Centre, Bengaluru",Bengaluru,Karnataka,Multi-specialty,True,304
+H0099,"Seva Multispecialty Hospital, Bengaluru",Bengaluru,Karnataka,Multi-specialty,True,135
+H0100,"Apollo Star Hospital & Research Centre, Bengaluru",Bengaluru,Karnataka,Multi-specialty,True,148
+H0101,"Galaxy Multispecialty Hospital, Bengaluru",Bengaluru,Karnataka,Multi-specialty,True,166
+H0102,"Wellness Hospital & Research Centre, Bengaluru",Bengaluru,Karnataka,Multi-specialty,True,97
+H0103,"Arogya Medical Centre, Bengaluru",Bengaluru,Karnataka,General,True,20
+H0104,"Seva Multispecialty Hospital, Bengaluru",Bengaluru,Karnataka,Multi-specialty,True,177
+H0105,"Life Hospital & Research Centre, Bengaluru",Bengaluru,Karnataka,Multi-specialty,False,303
+H0106,"Unity Hospital, Bengaluru",Bengaluru,Karnataka,General,True,101
+H0107,"Lotus Multispecialty Hospital, Bengaluru",Bengaluru,Karnataka,Multi-specialty,True,297
+H0108,"Care Hospital & Research Centre, Bengaluru",Bengaluru,Karnataka,Multi-specialty,False,205
+H0109,"Care Medical Centre, Bengaluru",Bengaluru,Karnataka,General,True,73
+H0110,"Lotus Medical Centre, Bengaluru",Bengaluru,Karnataka,General,False,86
+H0111,"City Multispecialty Hospital, Bengaluru",Bengaluru,Karnataka,Multi-specialty,False,378
+H0112,"Galaxy Multispecialty Hospital, Bengaluru",Bengaluru,Karnataka,Multi-specialty,False,376
+H0113,"Galaxy Multispecialty Hospital, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,120
+H0114,"Sanjeevani Multispecialty Hospital, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,304
+H0115,"Unity Nursing Home, Hyderabad",Hyderabad,Telangana,Multi-specialty,False,313
+H0116,"Wellness Hospital & Research Centre, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,85
+H0117,"Wellness Hospital, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,264
+H0118,"Unity Nursing Home, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,138
+H0119,"Sanjeevani Nursing Home, Hyderabad",Hyderabad,Telangana,Multi-specialty,False,339
+H0120,"Sanjeevani Nursing Home, Hyderabad",Hyderabad,Telangana,Multi-specialty,False,319
+H0121,"Metro Medical Centre, Hyderabad",Hyderabad,Telangana,General,True,107
+H0122,"Wellness Nursing Home, Hyderabad",Hyderabad,Telangana,General,True,54
+H0123,"Metro Multispecialty Hospital, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,119
+H0124,"Arogya Hospital & Research Centre, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,359
+H0125,"Sahyadri Medical Centre, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,385
+H0126,"Sunrise Hospital & Research Centre, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,205
+H0127,"Galaxy Nursing Home, Hyderabad",Hyderabad,Telangana,Multi-specialty,False,227
+H0128,"Sunrise Multispecialty Hospital, Hyderabad",Hyderabad,Telangana,Multi-specialty,False,251
+H0129,"Medicity Hospital, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,365
+H0130,"Life Medical Centre, Hyderabad",Hyderabad,Telangana,General,True,54
+H0131,"Arogya Medical Centre, Hyderabad",Hyderabad,Telangana,General,True,107
+H0132,"Prime Multispecialty Hospital, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,110
+H0133,"City Nursing Home, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,118
+H0134,"Sanjeevani Nursing Home, Hyderabad",Hyderabad,Telangana,Multi-specialty,False,147
+H0135,"Prime Hospital & Research Centre, Hyderabad",Hyderabad,Telangana,Multi-specialty,False,76
+H0136,"Prime Multispecialty Hospital, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,365
+H0137,"Sunrise Hospital & Research Centre, Hyderabad",Hyderabad,Telangana,Multi-specialty,False,371
+H0138,"Shanti Hospital & Research Centre, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,238
+H0139,"Om Multispecialty Hospital, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,335
+H0140,"Om Nursing Home, Hyderabad",Hyderabad,Telangana,Multi-specialty,True,256
+H0141,"Om Nursing Home, Chennai",Chennai,Tamil Nadu,Multi-specialty,False,95
+H0142,"Prime Multispecialty Hospital, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,355
+H0143,"Sunrise Nursing Home, Chennai",Chennai,Tamil Nadu,General,True,48
+H0144,"Sunrise Medical Centre, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,83
+H0145,"Sanjeevani Hospital, Chennai",Chennai,Tamil Nadu,General,True,79
+H0146,"Care Nursing Home, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,330
+H0147,"Sanjeevani Hospital, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,43
+H0148,"Galaxy Nursing Home, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,252
+H0149,"Shanti Hospital & Research Centre, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,213
+H0150,"Life Nursing Home, Chennai",Chennai,Tamil Nadu,General,True,28
+H0151,"Arogya Multispecialty Hospital, Chennai",Chennai,Tamil Nadu,Multi-specialty,False,201
+H0152,"Shanti Nursing Home, Chennai",Chennai,Tamil Nadu,General,True,74
+H0153,"Life Hospital, Chennai",Chennai,Tamil Nadu,General,True,82
+H0154,"Wellness Nursing Home, Chennai",Chennai,Tamil Nadu,General,True,15
+H0155,"Wellness Hospital, Chennai",Chennai,Tamil Nadu,General,True,95
+H0156,"Care Hospital, Chennai",Chennai,Tamil Nadu,General,True,101
+H0157,"Medicity Hospital, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,106
+H0158,"Global Hospital, Chennai",Chennai,Tamil Nadu,General,True,56
+H0159,"Sunrise Hospital & Research Centre, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,120
+H0160,"Om Nursing Home, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,213
+H0161,"Arogya Medical Centre, Chennai",Chennai,Tamil Nadu,General,True,118
+H0162,"Seva Hospital & Research Centre, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,335
+H0163,"Care Medical Centre, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,198
+H0164,"Arogya Hospital & Research Centre, Chennai",Chennai,Tamil Nadu,Multi-specialty,False,352
+H0165,"Lotus Hospital & Research Centre, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,313
+H0166,"Metro Medical Centre, Chennai",Chennai,Tamil Nadu,Multi-specialty,True,137
+H0167,"Sunrise Nursing Home, Chennai",Chennai,Tamil Nadu,General,True,28
+H0168,"Galaxy Nursing Home, Chennai",Chennai,Tamil Nadu,General,False,119
+H0169,"Unity Nursing Home, Nagpur",Nagpur,Maharashtra,General,True,73
+H0170,"Hope Hospital, Nagpur",Nagpur,Maharashtra,General,False,27
+H0171,"Wellness Hospital, Nagpur",Nagpur,Maharashtra,Multi-specialty,True,194
+H0172,"Global Nursing Home, Nagpur",Nagpur,Maharashtra,Multi-specialty,False,379
+H0173,"Global Hospital, Nagpur",Nagpur,Maharashtra,General,True,85
+H0174,"Global Medical Centre, Nagpur",Nagpur,Maharashtra,Multi-specialty,True,391
+H0175,"Arogya Hospital & Research Centre, Nagpur",Nagpur,Maharashtra,Multi-specialty,False,149
+H0176,"City Hospital & Research Centre, Nagpur",Nagpur,Maharashtra,Multi-specialty,False,250
+H0177,"Arogya Multispecialty Hospital, Nagpur",Nagpur,Maharashtra,Multi-specialty,True,363
+H0178,"Prime Hospital, Nagpur",Nagpur,Maharashtra,Multi-specialty,True,311
+H0179,"Sunrise Multispecialty Hospital, Nagpur",Nagpur,Maharashtra,Multi-specialty,False,43
+H0180,"Seva Hospital, Nagpur",Nagpur,Maharashtra,General,False,107
+H0181,"Sunrise Hospital, Nagpur",Nagpur,Maharashtra,General,True,51
+H0182,"Apollo Star Hospital & Research Centre, Nagpur",Nagpur,Maharashtra,Multi-specialty,True,112
+H0183,"Hope Hospital & Research Centre, Nagpur",Nagpur,Maharashtra,Multi-specialty,True,251
+H0184,"Global Hospital, Nagpur",Nagpur,Maharashtra,General,True,39
+H0185,"Wellness Hospital & Research Centre, Nagpur",Nagpur,Maharashtra,Multi-specialty,True,49
+H0186,"Apollo Star Nursing Home, Nagpur",Nagpur,Maharashtra,General,False,85
+H0187,"Wellness Medical Centre, Jaipur",Jaipur,Rajasthan,General,True,71
+H0188,"Unity Multispecialty Hospital, Jaipur",Jaipur,Rajasthan,Multi-specialty,True,115
+H0189,"Wellness Multispecialty Hospital, Jaipur",Jaipur,Rajasthan,Multi-specialty,True,129
+H0190,"Apollo Star Multispecialty Hospital, Jaipur",Jaipur,Rajasthan,Multi-specialty,True,281
+H0191,"Prime Hospital, Jaipur",Jaipur,Rajasthan,General,True,106
+H0192,"Prime Hospital & Research Centre, Jaipur",Jaipur,Rajasthan,Multi-specialty,True,77
+H0193,"Unity Nursing Home, Jaipur",Jaipur,Rajasthan,General,True,48
+H0194,"Apollo Star Multispecialty Hospital, Jaipur",Jaipur,Rajasthan,Multi-specialty,True,392
+H0195,"City Hospital, Jaipur",Jaipur,Rajasthan,General,True,43
+H0196,"Shanti Hospital & Research Centre, Jaipur",Jaipur,Rajasthan,Multi-specialty,True,372
+H0197,"Sahyadri Medical Centre, Jaipur",Jaipur,Rajasthan,General,True,19
+H0198,"Shanti Nursing Home, Jaipur",Jaipur,Rajasthan,General,True,100
+H0199,"Apollo Star Hospital & Research Centre, Jaipur",Jaipur,Rajasthan,Multi-specialty,True,95
+H0200,"Life Multispecialty Hospital, Jaipur",Jaipur,Rajasthan,Multi-specialty,False,365
+H0201,"Prime Hospital, Jaipur",Jaipur,Rajasthan,General,True,29
+H0202,"Galaxy Nursing Home, Jaipur",Jaipur,Rajasthan,Multi-specialty,True,197
+H0203,"Arogya Hospital & Research Centre, Jaipur",Jaipur,Rajasthan,Multi-specialty,False,316
+H0204,"Arogya Hospital, Jaipur",Jaipur,Rajasthan,General,True,102
+H0205,"City Multispecialty Hospital, Indore",Indore,Madhya Pradesh,Multi-specialty,False,58
+H0206,"Sahyadri Hospital, Indore",Indore,Madhya Pradesh,Multi-specialty,True,386
+H0207,"Medicity Hospital & Research Centre, Indore",Indore,Madhya Pradesh,Multi-specialty,True,57
+H0208,"Apollo Star Medical Centre, Indore",Indore,Madhya Pradesh,General,True,116
+H0209,"Hope Multispecialty Hospital, Indore",Indore,Madhya Pradesh,Multi-specialty,True,41
+H0210,"Prime Nursing Home, Indore",Indore,Madhya Pradesh,Multi-specialty,True,329
+H0211,"Arogya Multispecialty Hospital, Indore",Indore,Madhya Pradesh,Multi-specialty,True,133
+H0212,"Hope Nursing Home, Indore",Indore,Madhya Pradesh,General,True,112
+H0213,"Metro Medical Centre, Indore",Indore,Madhya Pradesh,General,True,101
+H0214,"Prime Medical Centre, Indore",Indore,Madhya Pradesh,Multi-specialty,False,198
+H0215,"Om Nursing Home, Indore",Indore,Madhya Pradesh,General,False,87
+H0216,"Lotus Multispecialty Hospital, Indore",Indore,Madhya Pradesh,Multi-specialty,True,224
+H0217,"Wellness Multispecialty Hospital, Indore",Indore,Madhya Pradesh,Multi-specialty,False,341
+H0218,"Sahyadri Hospital, Indore",Indore,Madhya Pradesh,General,False,17
+H0219,"Hope Hospital & Research Centre, Indore",Indore,Madhya Pradesh,Multi-specialty,False,272
+H0220,"Wellness Hospital, Indore",Indore,Madhya Pradesh,General,True,100
+H0221,"Sanjeevani Hospital, Indore",Indore,Madhya Pradesh,Multi-specialty,True,293
+H0222,"Global Nursing Home, Indore",Indore,Madhya Pradesh,Multi-specialty,True,60
+H0223,"Prime Nursing Home, Lucknow",Lucknow,Uttar Pradesh,General,True,96
+H0224,"Apollo Star Hospital, Lucknow",Lucknow,Uttar Pradesh,General,True,98
+H0225,"City Hospital & Research Centre, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,True,202
+H0226,"Lotus Hospital & Research Centre, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,True,255
+H0227,"Global Hospital & Research Centre, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,False,105
+H0228,"Care Medical Centre, Lucknow",Lucknow,Uttar Pradesh,General,True,95
+H0229,"Unity Hospital & Research Centre, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,True,368
+H0230,"Galaxy Multispecialty Hospital, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,True,381
+H0231,"Galaxy Hospital, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,True,395
+H0232,"Life Multispecialty Hospital, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,True,221
+H0233,"Unity Nursing Home, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,False,200
+H0234,"Prime Nursing Home, Lucknow",Lucknow,Uttar Pradesh,General,True,18
+H0235,"Global Hospital, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,False,232
+H0236,"Om Multispecialty Hospital, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,False,270
+H0237,"Sanjeevani Nursing Home, Lucknow",Lucknow,Uttar Pradesh,General,False,58
+H0238,"Global Hospital & Research Centre, Lucknow",Lucknow,Uttar Pradesh,Multi-specialty,True,296
+H0239,"Global Nursing Home, Lucknow",Lucknow,Uttar Pradesh,General,True,87
+H0240,"Apollo Star Medical Centre, Lucknow",Lucknow,Uttar Pradesh,General,True,15
+H0241,"Lotus Hospital, Nashik",Nashik,Maharashtra,General,True,31
+H0242,"Seva Medical Centre, Nashik",Nashik,Maharashtra,General,True,100
+H0243,"Wellness Nursing Home, Nashik",Nashik,Maharashtra,General,False,117
+H0244,"Prime Multispecialty Hospital, Nashik",Nashik,Maharashtra,Multi-specialty,False,73
+H0245,"Galaxy Hospital, Nashik",Nashik,Maharashtra,Multi-specialty,False,386
+H0246,"Sanjeevani Nursing Home, Nashik",Nashik,Maharashtra,Multi-specialty,False,115
+H0247,"Prime Multispecialty Hospital, Nashik",Nashik,Maharashtra,Multi-specialty,False,162
+H0248,"Sanjeevani Hospital, Nashik",Nashik,Maharashtra,General,True,94
+H0249,"Sunrise Hospital & Research Centre, Nashik",Nashik,Maharashtra,Multi-specialty,False,252
+H0250,"City Nursing Home, Nashik",Nashik,Maharashtra,General,True,68
+H0251,"Life Nursing Home, Gondia",Gondia,Maharashtra,General,False,94
+H0252,"Global Multispecialty Hospital, Gondia",Gondia,Maharashtra,Multi-specialty,True,254
+H0253,"Prime Multispecialty Hospital, Gondia",Gondia,Maharashtra,Multi-specialty,False,393
+H0254,"Seva Hospital & Research Centre, Gondia",Gondia,Maharashtra,Multi-specialty,False,237
+H0255,"Medicity Multispecialty Hospital, Gondia",Gondia,Maharashtra,Multi-specialty,True,167
+H0256,"Sunrise Nursing Home, Gondia",Gondia,Maharashtra,Multi-specialty,False,344
+H0257,"Sahyadri Hospital, Gondia",Gondia,Maharashtra,General,True,53
+H0258,"Life Medical Centre, Gondia",Gondia,Maharashtra,General,True,68
+H0259,"Shanti Hospital & Research Centre, Gondia",Gondia,Maharashtra,Multi-specialty,False,161
+H0260,"Global Hospital, Gondia",Gondia,Maharashtra,General,True,92
+H0261,"Hope Medical Centre, Bhopal",Bhopal,Madhya Pradesh,General,True,64
+H0262,"Sahyadri Hospital, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,True,320
+H0263,"Prime Hospital & Research Centre, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,False,369
+H0264,"Medicity Nursing Home, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,True,363
+H0265,"Metro Hospital & Research Centre, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,False,141
+H0266,"Hope Hospital, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,False,133
+H0267,"Life Hospital, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,False,129
+H0268,"Sahyadri Nursing Home, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,False,117
+H0269,"Shanti Multispecialty Hospital, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,True,221
+H0270,"Sanjeevani Nursing Home, Bhopal",Bhopal,Madhya Pradesh,General,True,51
+H0271,"Wellness Hospital & Research Centre, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,True,396
+H0272,"Prime Nursing Home, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,True,177
+H0273,"Arogya Medical Centre, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,True,245
+H0274,"Unity Nursing Home, Bhopal",Bhopal,Madhya Pradesh,General,True,79
+H0275,"Sanjeevani Multispecialty Hospital, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,True,89
+H0276,"Metro Multispecialty Hospital, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,True,359
+H0277,"Hope Nursing Home, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,True,196
+H0278,"Wellness Hospital & Research Centre, Bhopal",Bhopal,Madhya Pradesh,Multi-specialty,True,389
+H0279,"Shree Sai Care Hospital, Nashik",Nashik,Maharashtra,General,True,40
+H0280,"Lifeline Nursing Home, Gondia",Gondia,Maharashtra,General,True,40

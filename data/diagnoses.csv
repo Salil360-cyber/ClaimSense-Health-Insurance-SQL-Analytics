@@ -1,0 +1,26 @@
+diag_code,diagnosis,category,avg_los_days
+D01,Dengue fever,Infectious,3
+D02,Typhoid,Infectious,4
+D03,Malaria,Infectious,3
+D04,Pneumonia,Respiratory,5
+D05,Asthma attack,Respiratory,2
+D06,COVID-19,Respiratory,6
+D07,Heart attack (angioplasty),Cardiac,5
+D08,Bypass surgery,Cardiac,9
+D09,Heart rhythm disorder,Cardiac,3
+D10,Knee replacement,Orthopaedic,5
+D11,Fracture surgery,Orthopaedic,4
+D12,Spine surgery,Orthopaedic,6
+D13,Normal delivery,Maternity,3
+D14,C-section delivery,Maternity,4
+D15,Kidney stones,Renal,2
+D16,Dialysis (cycle),Renal,1
+D17,Cataract surgery,Eye,1
+D18,Appendix removal,General surgery,3
+D19,Gall bladder removal,General surgery,3
+D20,Hernia repair,General surgery,2
+D21,Chemotherapy (cycle),Cancer,2
+D22,Cancer surgery,Cancer,8
+D23,Diabetes complications,Metabolic,4
+D24,Gastroenteritis,Infectious,2
+D25,Stroke,Neuro,8
