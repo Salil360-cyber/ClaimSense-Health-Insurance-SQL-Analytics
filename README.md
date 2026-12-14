@@ -6,6 +6,8 @@
 
 ![Claims by month](images/01_monthly_claims.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Key findings
 
 | # | Question | Finding |
